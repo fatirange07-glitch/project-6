@@ -1,0 +1,4 @@
+===== LOG RECOVERY DATA =====
+Waktu Mulai : Wed 12/10/2025  9:13:20.06
+Folder Sumber: "C:\Users\ASUS INVIDIA\Desktop\SimulasiDrive_D"
+Folder Tujuan: "C:\Users\ASUS INVIDIA\Desktop\SimulasiDrive_C\DataRecovery_20251210_913"
